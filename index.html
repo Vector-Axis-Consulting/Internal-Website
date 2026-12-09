@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b2b">
+  <title>Vector Axis Consulting | Premium Digital Presence &amp; Business Solutions</title>
+  <meta name="description" content="Vector Axis Consulting is a premium digital presence consultancy helping businesses strengthen credibility, improve online visibility and create clearer customer enquiry journeys.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vector Axis Consulting">
+  <meta property="og:title" content="Vector Axis Consulting | Premium Digital Presence &amp; Business Solutions">
+  <meta property="og:description" content="Premium website design, Google Business Profile and WhatsApp Business solutions for businesses that value a considered digital presence.">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <!-- After you launch, add: <link rel="canonical" href="https://YOUR-DOMAIN/"> , og:url and og:image (a 1200x630 image) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 2A22 22 0 0 0 2 24h22V2Z' fill='%2324b7c1'/%3E%3Cpath d='M24 2v22h22A22 22 0 0 0 24 2Z' fill='%230e6d82'/%3E%3Cpath d='M2 24a22 22 0 0 0 22 22V24H2Z' fill='%23147f91'/%3E%3Cpath d='M24 24v22a22 22 0 0 0 22-22H24Z' fill='%23e9a64e'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Vector Axis Consulting",
+    "slogan": "Get found. Get enquiries. Get growing.",
+    "description": "Premium digital presence solutions combining website design, Google Business Profile setup and WhatsApp Business configuration.",
+    "telephone": "+917499817638",
+    "email": "vectoraxisconsulting@gmail.com",
+    "serviceType": ["Website design and development", "Google Business Profile and Maps setup", "WhatsApp Business setup"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    :root {
+      --ink: #071b2b;
+      --ink-2: #0c2a3d;
+      --ink-3: #12384b;
+      --teal: #18a6b5;
+      --teal-bright: #31c3cc;
+      --teal-soft: #dff5f3;
+      --teal-text: #06717c;
+      --paper: #f5f8f8;
+      --white: #ffffff;
+      --muted: #a7bac3;
+      --body: #4a5f69;
+      --subtle: #5a727d;
+      --line: rgba(10, 43, 59, .12);
+      --orange: #efa953;
+      --shadow: 0 24px 70px rgba(5, 28, 42, .12);
+      --radius: 24px;
+      --max: 1160px;
+      --font-display: "Sora", "Inter", ui-sans-serif, system-ui, sans-serif;
+      --font-body: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: var(--font-body); font-size: 16px; line-height: 1.6;
+      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+    :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
+    .hero :focus-visible, .value :focus-visible, .closing-panel :focus-visible, .site-header :focus-visible { outline-color: var(--teal-bright); }
+    .skip-link { position: absolute; left: 16px; top: -60px; z-index: 100; padding: 10px 16px; border-radius: 10px; background: white; color: var(--ink); font-size: 14px; font-weight: 600; transition: top .2s; }
+    .skip-link:focus { top: 14px; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--teal-text); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+    .section-title { max-width: 720px; margin: 18px 0 16px; font-size: clamp(32px, 4vw, 52px); line-height: 1.08; letter-spacing: -.035em; font-weight: 700; }
+    .section-copy { max-width: 620px; margin: 0; color: var(--body); font-size: 16px; line-height: 1.75; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 26px; border-radius: 999px; font-size: 14px; font-weight: 600; letter-spacing: -.005em; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; cursor: pointer; border: 1px solid transparent; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--teal-bright); color: #062333; box-shadow: 0 12px 28px rgba(49,195,204,.22); }
+    .btn-primary:hover { background: #53d4d7; box-shadow: 0 16px 34px rgba(49,195,204,.32); }
+    .btn-outline { color: var(--white); border-color: rgba(255,255,255,.26); background: rgba(255,255,255,.04); }
+    .btn-outline:hover { background: rgba(255,255,255,.1); }
+    .arrow { font-size: 17px; line-height: 0; }
+
+    /* Navigation */
+    .site-header { position: fixed; inset: 0 0 auto; z-index: 50; color: white; border-bottom: 1px solid rgba(255,255,255,.1); transition: background .3s ease, backdrop-filter .3s ease, border-color .3s ease; }
+    .site-header.scrolled { background: rgba(7,27,43,.84); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-color: rgba(255,255,255,.08); }
+    .nav { height: 84px; display: flex; align-items: center; justify-content: space-between; transition: height .3s ease; }
+    .site-header.scrolled .nav { height: 68px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; }
+    .brand-mark { width: 40px; height: 40px; display: block; flex: 0 0 auto; }
+    .brand-name { display: flex; flex-direction: column; gap: 3px; font-family: var(--font-display); font-size: 15px; font-weight: 700; letter-spacing: .1em; line-height: 1.05; }
+    .brand-name small { color: #a6c5cc; font-family: var(--font-body); font-size: 9px; font-weight: 600; letter-spacing: .26em; }
+    .nav-links { display: flex; align-items: center; gap: 32px; color: #c9d8dc; font-size: 14px; font-weight: 500; }
+    .nav-links a { transition: color .2s ease; }
+    .nav-links a:not(.btn):hover { color: var(--teal-bright); }
+    .nav-cta { min-height: 44px; padding-inline: 20px; color: var(--ink); background: white; font-size: 13px; }
+    .nav-links .nav-cta { color: var(--ink); }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; background: transparent; color: white; cursor: pointer; }
+
+    /* Hero */
+    .hero {
+      position: relative; overflow: hidden; color: white;
+      min-height: 800px; padding: 172px 0 84px;
+      background: radial-gradient(ellipse at 76% 43%, rgba(25,166,181,.23), transparent 32%),
+                  radial-gradient(ellipse at 10% 2%, rgba(32,95,119,.28), transparent 38%),
+                  linear-gradient(135deg, #061725 0%, #082438 58%, #092b3b 100%);
+    }
+    .hero::before { content: ""; position: absolute; inset: 0; opacity: .22; pointer-events: none;
+      background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
+      background-size: 58px 58px; -webkit-mask-image: linear-gradient(to bottom, black, transparent 85%); mask-image: linear-gradient(to bottom, black, transparent 85%); }
+    .hero::after { content: ""; position: absolute; width: 580px; height: 580px; right: -230px; top: 130px; border: 1px solid rgba(49,195,204,.17); border-radius: 50%; box-shadow: 0 0 0 58px rgba(49,195,204,.025), 0 0 0 116px rgba(49,195,204,.02); pointer-events: none; }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 52px; }
+    .hero .eyebrow { color: #58d0d2; }
+    .hero h1 { max-width: 680px; margin: 26px 0 24px; font-size: clamp(40px, 4.8vw, 60px); line-height: 1.05; letter-spacing: -.04em; font-weight: 700; }
+    .hero h1 span { color: var(--teal-bright); }
+    .hero-copy { max-width: 540px; margin: 0; color: #bccdd3; font-size: 17px; line-height: 1.75; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+    .hero-note { display: flex; flex-wrap: wrap; gap: 10px; margin: 36px 0 0; padding: 0; list-style: none; }
+    .hero-note li { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; color: #c3d3d8; background: rgba(255,255,255,.04); font-size: 13px; font-weight: 500; }
+    .hero-note li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal-bright); box-shadow: 0 0 0 4px rgba(49,195,204,.14); }
+
+    /* Hero visual */
+    .visual-wrap { position: relative; min-height: 475px; display: flex; align-items: center; justify-content: center; }
+    .visual-glow { position: absolute; width: 390px; height: 390px; border-radius: 50%; background: rgba(21,160,175,.17); filter: blur(58px); }
+    .dashboard { position: relative; z-index: 2; width: min(100%, 475px); padding: 15px; border: 1px solid rgba(255,255,255,.18); border-radius: 25px; background: rgba(9,34,49,.8); box-shadow: 0 36px 90px rgba(0,0,0,.32); transform: rotate(-2deg); backdrop-filter: blur(14px); animation: drift 9s ease-in-out infinite; }
+    .dash-top { display: flex; align-items: center; justify-content: space-between; padding: 4px 5px 15px; color: #d6e4e8; font-size: 10px; font-weight: 700; letter-spacing: .06em; }
+    .dash-dots { display: flex; gap: 5px; }
+    .dash-dots i { display: block; width: 6px; height: 6px; border-radius: 50%; background: #45616c; }
+    .dash-body { display: grid; grid-template-columns: 1.1fr .9fr; gap: 10px; }
+    .mock-site { min-height: 267px; padding: 13px; border-radius: 15px; background: #f6f9f8; color: var(--ink); overflow: hidden; }
+    .mock-site-bar { display: flex; justify-content: space-between; align-items: center; font-size: 7px; font-weight: 800; letter-spacing: .07em; }
+    .mock-logo { width: 19px; height: 19px; border-radius: 6px; background: var(--ink); display: inline-grid; place-items: center; color: var(--teal-bright); font-size: 8px; }
+    .mock-hero { margin-top: 24px; padding: 15px 11px; border-radius: 10px; color: white; background: linear-gradient(135deg, #0b2c3d, #126a78); }
+    .mock-hero small { color: #83e2e2; font-size: 6px; letter-spacing: .13em; text-transform: uppercase; }
+    .mock-hero b { display: block; max-width: 155px; margin: 7px 0; font-family: var(--font-display); font-size: 17px; line-height: 1.05; letter-spacing: -.04em; }
+    .mock-hero span { display: inline-block; margin-top: 5px; padding: 5px 9px; border-radius: 20px; color: #073044; background: #5ad0d2; font-size: 6px; font-weight: 800; }
+    .mock-lines { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 11px; }
+    .mock-line { height: 42px; border-radius: 7px; background: #e4eeee; position: relative; overflow: hidden; }
+    .mock-line::before, .mock-line::after { content: ""; position: absolute; left: 7px; height: 4px; border-radius: 5px; background: #a7c3c5; }
+    .mock-line::before { top: 11px; width: 55%; }
+    .mock-line::after { top: 20px; width: 75%; opacity: .55; }
+    .mock-side { display: flex; flex-direction: column; gap: 10px; }
+    .mock-card { flex: 1; padding: 12px; border: 1px solid rgba(255,255,255,.1); border-radius: 13px; background: rgba(255,255,255,.065); }
+    .mock-card-label { color: #9db4bc; font-size: 7px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .map-mini { height: 72px; margin-top: 9px; border-radius: 8px; position: relative; overflow: hidden; background-color: #173c4c; background-image: linear-gradient(28deg, transparent 43%, rgba(75,162,164,.55) 44%, rgba(75,162,164,.55) 47%, transparent 48%), linear-gradient(116deg, transparent 38%, rgba(75,162,164,.45) 39%, rgba(75,162,164,.45) 43%, transparent 44%), linear-gradient(0deg, transparent 68%, rgba(255,255,255,.08) 69%, rgba(255,255,255,.08) 71%, transparent 72%); }
+    .map-pin { position: absolute; left: 53%; top: 28%; width: 19px; height: 19px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); display: grid; place-items: center; background: var(--teal-bright); box-shadow: 0 3px 12px rgba(0,0,0,.28); }
+    .map-pin::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #0b3444; }
+    .listing-lines { margin-top: 10px; display: grid; gap: 6px; }
+    .listing-lines i { display: block; height: 4px; border-radius: 6px; background: #426171; }
+    .listing-lines i:nth-child(2) { width: 70%; opacity: .7; }
+    .wa-head { display: flex; align-items: center; gap: 7px; margin-top: 10px; color: white; font-size: 8px; font-weight: 700; }
+    .wa-icon { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: #1fae79; color: white; }
+    .wa-icon svg { width: 12px; height: 12px; }
+    .wa-bubble { margin: 8px 0 0 23px; padding: 8px; border-radius: 9px 9px 9px 2px; background: #e0f5e8; color: #20473c; font-size: 7px; line-height: 1.4; }
+    .float-chip { position: absolute; z-index: 4; display: flex; align-items: center; gap: 9px; padding: 11px 15px; border: 1px solid rgba(255,255,255,.24); border-radius: 13px; color: white; background: rgba(12,42,57,.92); box-shadow: 0 15px 40px rgba(0,0,0,.2); backdrop-filter: blur(10px); font-size: 11px; font-weight: 600; }
+    .float-chip svg { width: 17px; height: 17px; color: var(--teal-bright); flex: 0 0 auto; }
+    .chip-top { top: 12px; right: -12px; animation: bob 7s ease-in-out infinite; }
+    .chip-bottom { bottom: 42px; left: -25px; animation: bob 8s ease-in-out -3s infinite; }
+    @keyframes drift { 0%, 100% { transform: rotate(-2deg) translateY(0); } 50% { transform: rotate(-2deg) translateY(-9px); } }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+    /* Signal bar */
+    .signal-bar { position: relative; z-index: 2; margin-top: 64px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.12); display: flex; align-items: center; justify-content: space-between; gap: 20px; color: #9ab3bc; font-size: 13px; }
+    .signal-bar strong { color: #dbe9ec; font-size: 12px; font-weight: 700; letter-spacing: .1em; }
+    .signal-items { display: flex; gap: 28px; flex-wrap: wrap; }
+    .signal-items span { display: inline-flex; align-items: center; gap: 9px; }
+    .signal-items span::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--teal-bright); }
+
+    /* Services */
+    .services { padding: 120px 0; background: var(--paper); }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 52px; }
+    .section-head .section-copy { max-width: 380px; padding-bottom: 6px; font-size: 15px; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .service-card { position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: 400px; padding: 32px 30px 30px; border: 1px solid rgba(8,39,56,.09); border-radius: 22px; background: white; box-shadow: 0 10px 35px rgba(4,36,51,.035); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .service-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); border-color: rgba(24,166,181,.4); }
+    .service-card::after { content: ""; position: absolute; width: 150px; height: 150px; right: -90px; bottom: -90px; border-radius: 50%; background: var(--teal-soft); opacity: .8; transition: transform .3s ease; }
+    .service-card:hover::after { transform: scale(1.6); }
+    .service-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 30px; }
+    .service-icon { width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; color: var(--teal-text); background: #e3f5f3; }
+    .service-icon svg { width: 27px; height: 27px; }
+    .service-index { color: var(--subtle); font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+    .service-card h3 { max-width: 260px; margin: 0 0 12px; font-size: 22px; line-height: 1.18; letter-spacing: -.03em; font-weight: 600; }
+    .service-card p { margin: 0 0 22px; color: var(--body); font-size: 14px; line-height: 1.7; }
+    .service-card ul { position: relative; z-index: 1; list-style: none; padding: 0; margin: 0; display: grid; gap: 11px; }
+    .service-card li { display: flex; align-items: flex-start; gap: 10px; color: #324c58; font-size: 14px; line-height: 1.5; }
+    .service-card li::before { content: ""; flex: 0 0 auto; width: 6px; height: 6px; margin-top: 8px; border-radius: 50%; background: var(--teal); }
+    .service-card a { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 26px; color: var(--teal-text); font-size: 13px; font-weight: 700; }
+    .service-card a:hover .arrow { transform: translate(2px, -2px); }
+    .service-card a .arrow { line-height: 1; transition: transform .2s ease; }
+
+    /* Audience */
+    .audience { padding: 100px 0; background: white; border-top: 1px solid var(--line); }
+    .audience-inner { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; align-items: center; }
+    .audience .section-title { margin-bottom: 0; font-size: clamp(30px, 3.4vw, 44px); }
+    .chips { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; margin: 0; padding: 0; }
+    .chips li { display: inline-flex; align-items: center; gap: 10px; padding: 13px 20px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: #1e3a47; font-size: 15px; font-weight: 500; transition: border-color .2s ease, transform .2s ease, background .2s ease; }
+    .chips li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--teal); }
+    .chips li:hover { border-color: rgba(24,166,181,.5); background: var(--teal-soft); transform: translateY(-2px); }
+
+    /* Value */
+    .value { padding: 112px 0; color: white; background: var(--ink); position: relative; overflow: hidden; }
+    .value::before { content: ""; position: absolute; width: 560px; height: 560px; right: -130px; top: -240px; border: 1px solid rgba(49,195,204,.18); border-radius: 50%; box-shadow: 0 0 0 70px rgba(49,195,204,.025), 0 0 0 140px rgba(49,195,204,.02); }
+    .value-grid { position: relative; display: grid; grid-template-columns: .9fr 1.1fr; gap: 85px; align-items: start; }
+    .value .eyebrow { color: var(--teal-bright); }
+    .value .section-title { color: white; font-size: clamp(32px, 3.9vw, 48px); }
+    .value .section-copy { color: #aec2c9; font-size: 15px; }
+    .value-points { display: grid; grid-template-columns: 1fr 1fr; gap: 34px 38px; padding-top: 12px; }
+    .value-point { border-top: 1px solid rgba(255,255,255,.16); padding-top: 20px; }
+    .value-point .num { color: var(--teal-bright); font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+    .value-point h3 { margin: 14px 0 9px; color: white; font-size: 19px; letter-spacing: -.02em; font-weight: 600; }
+    .value-point p { max-width: 260px; margin: 0; color: #a5bac2; font-size: 14px; line-height: 1.7; }
+
+    /* Process */
+    .process { padding: 112px 0 120px; background: #fff; }
+    .process .section-head { margin-bottom: 60px; }
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .process-item { position: relative; padding-top: 24px; border-top: 1px solid var(--line); }
+    .process-item::before { content: ""; position: absolute; top: -4px; left: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 5px #e6f5f3; }
+    .process-item .step { color: var(--subtle); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+    .process-item h3 { margin: 18px 0 10px; font-size: 19px; letter-spacing: -.02em; font-weight: 600; }
+    .process-item p { max-width: 240px; margin: 0; color: var(--body); font-size: 14px; line-height: 1.7; }
+
+    /* FAQ */
+    .faq { padding: 112px 0; background: var(--paper); }
+    .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; align-items: start; }
+    .faq-list { border-bottom: 1px solid var(--line); }
+    .faq-list details { border-top: 1px solid var(--line); }
+    .faq-list summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 0; cursor: pointer; list-style: none; font-family: var(--font-display); font-size: 18px; font-weight: 600; letter-spacing: -.015em; line-height: 1.35; }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { content: "+"; flex: 0 0 auto; width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--teal-text); font-family: var(--font-body); font-size: 20px; font-weight: 400; line-height: 1; transition: background .2s ease, transform .2s ease; }
+    .faq-list details[open] summary::after { content: "−"; background: var(--teal-soft); }
+    .faq-list summary:hover::after { background: var(--teal-soft); }
+    .faq-list details p { max-width: 600px; margin: -6px 0 26px; color: var(--body); font-size: 15px; line-height: 1.75; }
+
+    /* CTA */
+    .closing { padding: 0 0 96px; background: var(--paper); }
+    .closing-panel { position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: center; gap: 40px; padding: 60px 64px; color: white; border-radius: 28px; background: linear-gradient(115deg, #0a2b3d, #0a4656); box-shadow: 0 25px 60px rgba(5,40,55,.15); }
+    .closing-panel::before { content: ""; position: absolute; right: 13%; top: -160px; width: 360px; height: 360px; border: 1px solid rgba(90,221,221,.2); border-radius: 50%; box-shadow: 0 0 0 42px rgba(90,221,221,.03), 0 0 0 84px rgba(90,221,221,.025); }
+    .closing-copy { position: relative; z-index: 1; }
+    .closing-copy .eyebrow { color: #65d8d8; }
+    .closing-copy h2 { max-width: 600px; margin: 18px 0 12px; font-size: clamp(30px, 3.8vw, 44px); letter-spacing: -.035em; line-height: 1.08; font-weight: 700; }
+    .closing-copy p { margin: 0; color: #c0d4d9; font-size: 15px; line-height: 1.65; max-width: 500px; }
+    .closing-actions { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; flex-shrink: 0; }
+    .contact-number, .contact-email { display: flex; align-items: center; gap: 10px; color: #cfe0e4; font-size: 14px; transition: color .2s ease; }
+    .contact-number svg, .contact-email svg { width: 16px; height: 16px; color: #61d6d4; flex: 0 0 auto; }
+    .contact-number:hover, .contact-email:hover { color: #ffffff; }
+
+    /* Footer */
+    .site-footer { background: white; padding: 0 0 36px; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px 28px; border-top: 1px solid var(--line); padding-top: 28px; color: var(--subtle); font-size: 13px; }
+    .site-footer .footer-inner { margin-top: 0; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-family: var(--font-display); font-size: 13px; font-weight: 700; letter-spacing: .1em; }
+    .footer-brand svg { width: 26px; height: 26px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+    .footer-links a:hover { color: var(--teal-text); }
+
+    /* WhatsApp float */
+    .wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 45; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: var(--teal-bright); color: #062333; box-shadow: 0 14px 34px rgba(5,40,55,.3); transition: transform .2s ease, background .2s ease; }
+    .wa-float:hover { transform: translateY(-3px) scale(1.05); background: #53d4d7; }
+    .wa-float svg { width: 27px; height: 27px; position: relative; }
+    .wa-float::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--teal-bright); animation: ring 2.8s ease-out infinite; pointer-events: none; }
+    @keyframes ring { 0% { transform: scale(1); opacity: .65; } 100% { transform: scale(1.6); opacity: 0; } }
+
+    /* Motion */
+    .js .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; transition-delay: var(--d, 0ms); }
+    .js .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 980px) {
+      .hero-grid { gap: 18px; grid-template-columns: 1fr 1fr; }
+      .visual-wrap { transform: scale(.92); transform-origin: center right; }
+      .service-card { padding: 26px 22px; }
+      .value-grid { gap: 45px; }
+      .audience-inner, .faq-grid { gap: 40px; }
+    }
+    @media (max-width: 860px) {
+      .service-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: unset; }
+      .audience-inner, .faq-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .container { width: min(100% - 36px, var(--max)); }
+      .nav { height: 72px; }
+      .site-header.scrolled .nav { height: 64px; }
+      .menu-toggle { display: inline-grid; place-items: center; }
+      .nav-links { display: none; position: absolute; top: 72px; left: 18px; right: 18px; padding: 22px; border: 1px solid rgba(255,255,255,.14); border-radius: 17px; background: #0a2b3d; box-shadow: 0 20px 40px rgba(0,0,0,.2); flex-direction: column; align-items: stretch; gap: 20px; }
+      .nav-links.open { display: flex; }
+      .nav-cta { width: 100%; }
+      .hero { padding: 132px 0 64px; min-height: unset; }
+      .hero-grid { grid-template-columns: 1fr; gap: 12px; }
+      .hero h1 { max-width: 570px; }
+      .hero-copy { font-size: 16px; }
+      .visual-wrap { min-height: 400px; margin: 3px -5px -6px; transform: none; }
+      .dashboard { width: min(100%, 445px); }
+      .chip-top { right: -2px; top: 35px; }
+      .chip-bottom { left: -1px; bottom: 22px; }
+      .signal-bar { margin-top: 36px; align-items: flex-start; flex-direction: column; }
+      .signal-items { gap: 12px 22px; }
+      .services, .process, .faq { padding: 84px 0; }
+      .audience { padding: 76px 0; }
+      .section-head { display: block; margin-bottom: 34px; }
+      .section-head .section-copy { margin-top: 15px; }
+      .value { padding: 84px 0; }
+      .value-grid { grid-template-columns: 1fr; gap: 36px; }
+      .value-points { gap: 26px 20px; }
+      .process-grid { grid-template-columns: 1fr 1fr; gap: 38px 22px; }
+      .closing { padding-bottom: 68px; }
+      .closing-panel { display: block; padding: 40px 26px; border-radius: 22px; }
+      .closing-actions { margin-top: 28px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .site-footer { padding-bottom: 96px; }
+    }
+    @media (max-width: 480px) {
+      .brand-name { font-size: 13px; }
+      .brand-mark { width: 36px; height: 36px; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .btn, .closing-actions .btn { width: 100%; }
+      .visual-wrap { min-height: 345px; }
+      .dashboard { padding: 10px; }
+      .mock-site { min-height: 240px; }
+      .float-chip { padding: 9px 11px; font-size: 10px; }
+      .chip-top { top: 13px; }
+      .chip-bottom { bottom: 7px; }
+      .value-points { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: 1fr; }
+      .wa-float { right: 16px; bottom: 16px; width: 54px; height: 54px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Vector Axis Consulting home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 2A22 22 0 0 0 2 24h22V2Z" fill="#24b7c1"/>
+          <path d="M24 2v22h22A22 22 0 0 0 24 2Z" fill="#0e6d82"/>
+          <path d="M2 24a22 22 0 0 0 22 22V24H2Z" fill="#147f91"/>
+          <path d="M24 24v22a22 22 0 0 0 22-22H24Z" fill="#e9a64e"/>
+          <path d="M24 2v22h22" fill="none" stroke="#071b2b" stroke-width="1.2" opacity=".55"/>
+        </svg>
+        <span class="brand-name">VECTOR AXIS<small>CONSULTING</small></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#approach">Our approach</a>
+        <a href="#process">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn nav-cta" href="https://wa.me/917499817638?text=Hello%20Vector%20Axis%20Consulting%2C%20I%27d%20like%20to%20discuss%20your%20services." target="_blank" rel="noopener">Let’s talk <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow">Premium digital presence consultancy</div>
+            <h1>A more considered <span>digital presence</span> for your business.</h1>
+            <p class="hero-copy">We bring your website, Google Business Profile and WhatsApp Business presence together into a cohesive, professional experience—designed to strengthen credibility, improve visibility and make customer enquiries easier.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/917499817638?text=Hello%20Vector%20Axis%20Consulting%2C%20I%27d%20like%20to%20discuss%20my%20business%27s%20digital%20presence." target="_blank" rel="noopener">Start a consultation <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="btn btn-outline" href="#services">Explore our capabilities <span class="arrow" aria-hidden="true">↓</span></a>
+            </div>
+            <ul class="hero-note" aria-label="What we set up">
+              <li>Websites</li>
+              <li>Google Business Profile</li>
+              <li>WhatsApp Business</li>
+            </ul>
+          </div>
+
+          <div class="visual-wrap" role="img" aria-label="Illustration of a business website, Google listing and WhatsApp contact experience">
+            <div class="visual-glow"></div>
+            <div class="dashboard" aria-hidden="true">
+              <div class="dash-top"><span class="dash-dots"><i></i><i></i><i></i></span><span>YOUR DIGITAL PRESENCE</span><span>↗</span></div>
+              <div class="dash-body">
+                <div class="mock-site">
+                  <div class="mock-site-bar"><span class="mock-logo">VA</span><span>HOME&nbsp;&nbsp; SERVICES&nbsp;&nbsp; CONTACT</span></div>
+                  <div class="mock-hero"><small>Made to be discovered</small><b>A better first impression starts here.</b><span>GET IN TOUCH&nbsp; ↗</span></div>
+                  <div class="mock-lines"><div class="mock-line"></div><div class="mock-line"></div></div>
+                </div>
+                <div class="mock-side">
+                  <div class="mock-card">
+                    <div class="mock-card-label">Google business profile</div>
+                    <div class="map-mini"><span class="map-pin"></span></div>
+                    <div class="listing-lines"><i></i><i></i><i style="width:48%"></i></div>
+                  </div>
+                  <div class="mock-card">
+                    <div class="mock-card-label">Direct enquiries</div>
+                    <div class="wa-head"><span class="wa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></span> WhatsApp Business</div>
+                    <div class="wa-bubble">Hi! How can we help you today?</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="float-chip chip-top" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg> A professional online presence</div>
+            <div class="float-chip chip-bottom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg> Make it easier to enquire</div>
+          </div>
+        </div>
+        <div class="signal-bar">
+          <strong>THREE ESSENTIALS. ONE CONSIDERED PRESENCE.</strong>
+          <div class="signal-items"><span>Website</span><span>Google visibility</span><span>WhatsApp communication</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">What we do</div>
+            <h2 class="section-title">Three essential capabilities. One cohesive digital presence.</h2>
+          </div>
+          <p class="section-copy">Focused digital solutions that work together to communicate your value, build confidence and create a clear path from discovery to enquiry.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18M7 6h.01M10 6h.01M7 12h5M7 15h3M15 12h3v5h-3z"/></svg></div>
+              <span class="service-index">01 / WEB</span>
+            </div>
+            <h3>Website design &amp; development</h3>
+            <p>A polished, responsive destination that communicates your value clearly and gives prospective customers a confident next step.</p>
+            <ul>
+              <li>Responsive business landing page</li>
+              <li>Services, photos and contact information</li>
+              <li>Enquiry or booking form connected to Google Sheets</li>
+              <li>WhatsApp click-to-chat</li>
+              <li>Domain connection and website maintenance</li>
+            </ul>
+            <a href="https://wa.me/917499817638?text=I%27m%20interested%20in%20website%20design%20and%20development." target="_blank" rel="noopener">Discuss a website <span class="arrow" aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="service-card reveal" style="--d:90ms">
+            <div class="service-top">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.6"/></svg></div>
+              <span class="service-index">02 / VISIBILITY</span>
+            </div>
+            <h3>Google Business Profile &amp; Maps</h3>
+            <p>Present your business accurately and professionally across Google Search and Maps, making essential information easier to discover.</p>
+            <ul>
+              <li>Profile setup and verification assistance</li>
+              <li>Business details, categories and services</li>
+              <li>Photos, opening hours and description</li>
+              <li>Location and contact information</li>
+              <li>Profile accuracy and optimisation</li>
+            </ul>
+            <a href="https://wa.me/917499817638?text=I%27m%20interested%20in%20Google%20Business%20Profile%20setup." target="_blank" rel="noopener">Improve your listing <span class="arrow" aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="service-card reveal" style="--d:180ms">
+            <div class="service-top">
+              <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></div>
+              <span class="service-index">03 / CHAT</span>
+            </div>
+            <h3>WhatsApp Business setup</h3>
+            <p>Create a structured business communication experience with essential information and thoughtful, ready-to-use responses.</p>
+            <ul>
+              <li>Business profile and product catalogue</li>
+              <li>Greeting and away messages</li>
+              <li>Quick replies for common questions</li>
+              <li>Business hours and contact details</li>
+              <li>Customer communication setup</li>
+            </ul>
+            <a href="https://wa.me/917499817638?text=I%27m%20interested%20in%20WhatsApp%20Business%20setup." target="_blank" rel="noopener">Set up WhatsApp Business <span class="arrow" aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience" aria-labelledby="audienceTitle">
+      <div class="container audience-inner reveal">
+        <div>
+          <div class="eyebrow">Who we work with</div>
+          <h2 class="section-title" id="audienceTitle">Designed for businesses with ambition.</h2>
+        </div>
+        <ul class="chips">
+          <li>Professional services</li>
+          <li>Retail &amp; commerce</li>
+          <li>Healthcare &amp; wellness</li>
+          <li>Hospitality &amp; dining</li>
+          <li>Education &amp; coaching</li>
+          <li>Fitness &amp; lifestyle</li>
+          <li>Home &amp; field services</li>
+          <li>Emerging and established brands</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="value" id="approach">
+      <div class="container value-grid">
+        <div class="reveal">
+          <div class="eyebrow">A connected approach</div>
+          <h2 class="section-title">More than individual services. A connected digital presence.</h2>
+          <p class="section-copy">Your website, Google presence and direct communication channel each play a distinct role. We align these essentials into a consistent experience that reflects your business and supports the customer journey.</p>
+        </div>
+        <div class="value-points">
+          <div class="value-point reveal"><span class="num">01 — DISCOVER</span><h3>Strengthen discoverability</h3><p>Make accurate, useful business information easier to find when people search for the services you offer.</p></div>
+          <div class="value-point reveal" style="--d:80ms"><span class="num">02 — UNDERSTAND</span><h3>Build a consistent impression</h3><p>Present your services, information and brand with clarity across key digital touchpoints.</p></div>
+          <div class="value-point reveal" style="--d:160ms"><span class="num">03 — CONNECT</span><h3>Create a clearer path to enquiry</h3><p>Give prospective customers straightforward ways to contact your business and discuss their needs.</p></div>
+          <div class="value-point reveal" style="--d:240ms"><span class="num">04 — MAINTAIN</span><h3>Maintain a polished presence</h3><p>Keep core website content and business information accurate with practical ongoing support.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">A considered process</div>
+            <h2 class="section-title">A clear process. A considered result.</h2>
+          </div>
+          <p class="section-copy">A structured process keeps decisions clear, priorities aligned and delivery focused—from the initial discussion through to launch.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-item reveal"><span class="step">STEP 01</span><h3>Understand</h3><p>We learn about your business, services, customers and goals.</p></div>
+          <div class="process-item reveal" style="--d:90ms"><span class="step">STEP 02</span><h3>Prepare</h3><p>We collect your business details, content, photos and requirements.</p></div>
+          <div class="process-item reveal" style="--d:180ms"><span class="step">STEP 03</span><h3>Build &amp; configure</h3><p>We create your website and set up the relevant business profiles.</p></div>
+          <div class="process-item reveal" style="--d:270ms"><span class="step">STEP 04</span><h3>Review &amp; launch</h3><p>We test the experience, make final checks and help you go live.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container faq-grid">
+        <div class="reveal">
+          <div class="eyebrow">Questions</div>
+          <h2 class="section-title">Clarity before we begin.</h2>
+          <p class="section-copy">A few practical answers about working with Vector Axis Consulting.</p>
+        </div>
+        <div class="faq-list reveal" style="--d:100ms">
+          <details>
+            <summary>Do I need an existing website or Google listing?</summary>
+            <p>No. We can start from scratch, or improve what you already have. If your business already appears on Google, we can review and complete the listing instead of creating a new one.</p>
+          </details>
+          <details>
+            <summary>What information do you need from my business?</summary>
+            <p>Your business name, services, contact details, operating hours, relevant images and a logo if available. We provide clear guidance on the information required for each service.</p>
+          </details>
+          <details>
+            <summary>Who owns my domain name?</summary>
+            <p>You do. Your domain is registered in your name, and we help connect it to your website.</p>
+          </details>
+          <details>
+            <summary>What does website maintenance include?</summary>
+            <p>Maintenance is included with your website, covering hosting and domain connection and practical updates. We explain exactly what is covered before you start, so there are no surprises.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="contact">
+      <div class="container">
+        <div class="closing-panel reveal">
+          <div class="closing-copy">
+            <div class="eyebrow">Start with a conversation</div>
+            <h2>Give your business a stronger digital presence.</h2>
+            <p>Share your business objectives and what you would like to improve. We’ll help you identify a focused, practical next step.</p>
+          </div>
+          <div class="closing-actions">
+            <a class="btn btn-primary" href="https://wa.me/917499817638?text=Hello%20Vector%20Axis%20Consulting%2C%20I%27d%20like%20to%20discuss%20improving%20my%20business%20online." target="_blank" rel="noopener">Start a WhatsApp conversation <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="contact-number" href="tel:+917499817638"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h3l2 5-2 1.5a15 15 0 0 0 4.5 4.5L16 12l5 2v3c0 1.1-.9 2-2 2C10 19 5 14 5 5c0-1.1.9-2 2-2Z"/></svg> +91 74998 17638</a>
+            <a class="contact-email" href="mailto:vectoraxisconsulting@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> vectoraxisconsulting@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2A22 22 0 0 0 2 24h22V2Z" fill="#24b7c1"/><path d="M24 2v22h22A22 22 0 0 0 24 2Z" fill="#0e6d82"/><path d="M2 24a22 22 0 0 0 22 22V24H2Z" fill="#147f91"/><path d="M24 24v22a22 22 0 0 0 22-22H24Z" fill="#e9a64e"/></svg>
+        VECTOR AXIS CONSULTING
+      </a>
+      <span>Get found. Get enquiries. Get growing.</span>
+      <div class="footer-links"><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="mailto:vectoraxisconsulting@gmail.com">Email us</a></div>
+      <span>© <span id="year">2026</span> Vector Axis Consulting</span>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/917499817638?text=Hello%20Vector%20Axis%20Consulting%2C%20I%27d%20like%20to%20discuss%20your%20services." target="_blank" rel="noopener" aria-label="Chat with Vector Axis Consulting on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+  </a>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    const setMenu = (open) => {
+      navLinks.classList.toggle('open', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    };
+    menuToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) { setMenu(false); menuToggle.focus(); }
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach(el => observer.observe(el));
+    } else {
+      revealItems.forEach(el => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
